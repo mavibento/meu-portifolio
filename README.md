@@ -1,50 +1,23 @@
 # 💻 Portfólio Pessoal - Marcus Freitas
 
-Portfólio desenvolvido para reunir e apresentar meus projetos de desenvolvimento web, sistemas Full Stack, aplicações desktop e projetos acadêmicos.
+Portfólio para apresentar projetos de desenvolvimento web, Full Stack, desktop e acadêmicos.
 
-🔗 **Acesse o portfólio online:** 
-https://mavibento.github.io/meu-portifolio/
+🔗 **Portfólio:** https://mavibento.github.io/meu-portifolio/
 
-## 🚀 Tecnologias Utilizadas
+## 🚀 Tecnologias
+* **Frontend:** HTML5, CSS3, JavaScript.
+* **Backend & SSR:** Node.js (Express), Rust (Axum & Askama).
+* **Banco de Dados:** MySQL, PostgreSQL.
+* **Ferramentas:** Git, GitHub, GitHub Pages.
 
-* **HTML5 & CSS3:** Estruturação semântica e layout moderno em Dark Mode responsivo.
-* **JavaScript & Node.js:** Interatividade no frontend e construção de APIs REST com Express.
-* **Rust (Axum & Askama):** Aplicações web de alta performance e Server-Side Rendering (SSR).
-* **MySQL:** Modelagem e persistência de dados relacionais.
-* **Git, GitHub & GitHub Pages:** Versionamento de código, documentação e hospedagem contínua.
-
-## 📂 Projetos em Destaque
-
-* **VivaBrasil Turismo (Full Stack):** Aplicação de turismo nacional com catálogo dinâmico, API REST em Node.js/Express e banco de dados MySQL.
-* **GamerParts:** E-commerce de hardware gamer com filtro por categorias e carrinho interativo integrado ao WhatsApp.
-* **MarcusFlix:** Plataforma de catálogo de filmes e séries com banner em destaque, carrosséis dinâmicos e trailers integrados.
-* **Carteira de Investimentos em Rust:** Aplicação Full Stack SSR com Axum, Askama, estado concorrente thread-safe e cálculo automático de preço médio de ativos.
-* **Viagem dos Sonhos (Full Stack):** Plataforma de turismo internacional com Dark Mode, simulador dinâmico de pacotes e persistência de orçamentos e contatos no MySQL.
-* **Vini Lanches (Full Stack):** Cardápio digital de delivery com filtros por categoria, cadastro de clientes, carrinho com taxa de entrega, banco MySQL e fechamento via WhatsApp.
+## 📂 Projetos Principais
+* **VivaBrasil Turismo & Viagem dos Sonhos:** Aplicações Full Stack de turismo com catálogo, API REST (Node/Express) e MySQL.
+* **GamerParts & Vini Lanches:** E-commerce e cardápio digital com integração via WhatsApp.
+* **MarcusFlix:** Catálogo de filmes e séries com trailers e carrosséis.
+* **Carteira de Investimentos:** App Full Stack SSR em Rust (Axum/Askama) com cálculo de preço médio.
+* **BarberTech:** Sistema de agendamento para barbearia com SQL (INNER JOIN) e validação de horários.
 
 ## 📫 Contato
-
-* **LinkedIn:** https://linkedin.com
-* **GitHub:** https://github.com
-* **E-mail:** freitasmarcus71@gmail.com
-
-## 🚀 Tecnologias Utilizadas
-
-* **HTML5 & CSS3:** Estruturação semântica e layout moderno em Dark Mode responsivo.
-* **JavaScript & Node.js:** Interatividade no frontend e construção de APIs REST com Express.
-* **Rust (Axum & Askama):** Aplicações web de alta performance e Server-Side Rendering (SSR).
-* **MySQL:** Modelagem e persistência de dados relacionais.
-* **Git, GitHub & GitHub Pages:** Versionamento de código, documentação e hospedagem contínua.
-
-## 📂 Projetos em Destaque
-
-* **VivaBrasil Turismo (Full Stack):** Aplicação de turismo nacional com catálogo dinâmico, API REST em Node.js/Express e banco de dados MySQL.
-* **GamerParts:** E-commerce de hardware gamer com filtro por categorias e carrinho interativo integrado ao WhatsApp.
-* **MarcusFlix:** Plataforma de catálogo de filmes e séries com banner em destaque, carrosséis dinâmicos e trailers integrados.
-* **Carteira de Investimentos em Rust:** Aplicação Full Stack SSR com Axum, Askama, estado concorrente thread-safe e cálculo automático de preço médio de ativos.
-
-## 📫 Contato
-
-* **LinkedIn:** https://linkedin.com
-* **GitHub:** https://github.com
+* **LinkedIn:** https://linkedin.com/in/marcus-freitas-940023232/
+* **GitHub:** https://github.com/mavibento
 * **E-mail:** freitasmarcus71@gmail.com
