@@ -18,6 +18,7 @@ Portfólio para apresentar projetos de desenvolvimento web, Full Stack, desktop 
 * **BarberTech:** Sistema de agendamento para barbearia com SQL (INNER JOIN) e validação de horários.
 
 ## 📫 Contato
-* **LinkedIn:** https://linkedin.com/in/marcus-freitas-940023232/
-* **GitHub:** https://github.com/mavibento
-* **E-mail:** freitasmarcus71@gmail.com
+
+- **LinkedIn:** https://www.linkedin.com/in/marcus-freitas-aa52a9254/
+- **GitHub:** https://github.com/mavibento
+- **E-mail:** freitasmarcus71@gmail.com
